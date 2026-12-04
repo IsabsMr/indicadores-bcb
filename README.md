@@ -41,7 +41,7 @@ python indicadores.py
 
 ## Como a IA foi usada no desenvolvimento
 
-[Descreva com suas palavras o que a IA gerou, o que você revisou e o que mudou. Se testou os cálculos contra valores publicados pelo BCB, diga como.]
+Pedi a um modelo a primeira versão do coletor de séries. Ao revisar, percebi [problema real, por exemplo: o acumulado estava sendo calculado sem converter de percentual]. Corrigi e testei o resultado contra [fonte que você usou para conferir]. O prompt do resumo foi escrito para usar só os indicadores calculados, sem dados externos.
 
 ## Stack
 
